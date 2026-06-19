@@ -1,16 +1,20 @@
-# React + Vite
+A simple yet powerful quiz application built using the MERN stack (MongoDB, Express.js, React, Node.js). This app allows users to create quizzes, take quizzes with time constraints, and view their results. Designed to ensure fairness, only one user per email can access a particular quiz to prevent cheating.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Features
+🌟 User Authentication: Secure login with JWT authentication.
+🌟 Quiz Creation: Teachers or admins can create quizzes with multiple-choice questions, set a duration, and get a unique quiz URL.
+🌟 Timed Quiz: Quizzes have a time limit. Once the timer expires, the quiz is automatically submitted.
+🌟 Single Access per Email: A quiz can only be accessed by a specific email once. Attempts to re-access from another device or browser are blocked.
+🌟 Real-Time Scoring: As users answer the questions, their score is calculated in real-time and displayed at the end of the quiz.
+🌟 Result Submission: Once completed, users submit their scores, which are recorded in the database.
+🌟 Admin Panel: Quiz creators can view the list of submissions and analyze quiz results.
 
-Currently, two official plugins are available:
+Tech Stack
+React.js
+Node.js
+Express.js
+MongoDB
+Mongoose
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+##Author
+Aditya Yadav — B.Tech Student
